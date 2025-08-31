@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An HTML5 webpage showcasing lists, tables, media, and a complete form with native validation.">
+  <title>Enhanced HTML5 Page with Forms</title>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Enhanced HTML5 Page</h1>
+    <p>This page demonstrates lists, tables, media embedding, and a user-friendly form with HTML5 validation.</p>
+  </header>
+
+  <main>
+    <!-- Section: Lists -->
+    <section aria-labelledby="lists-heading">
+      <h2 id="lists-heading">Organizing Content with Lists</h2>
+      
+      <h3>Unordered List (Features)</h3>
+      <ul>
+        <li>Semantic HTML5 structure</li>
+        <li>Accessibility-focused design</li>
+        <li>SEO-friendly content</li>
+      </ul>
+
+      <h3>Ordered List (Steps)</h3>
+      <ol>
+        <li>Plan your content</li>
+        <li>Structure with semantic tags</li>
+        <li>Validate your HTML5 form</li>
+      </ol>
+
+      <h3>Description List (Glossary)</h3>
+      <dl>
+        <dt>SEO</dt>
+        <dd>Search Engine Optimization – making content more discoverable.</dd>
+        <dt>ARIA</dt>
+        <dd>Accessible Rich Internet Applications – attributes to improve accessibility.</dd>
+      </dl>
+    </section>
+
+    <!-- Section: Table -->
+    <section aria-labelledby="table-heading">
+      <h2 id="table-heading">Data Organized in a Table</h2>
+      <table border="1">
+        <caption>Sample Course Schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Topic</th>
+            <th scope="col">Duration</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>Introduction to HTML5</td>
+            <td>2 hours</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>Forms and Validation</td>
+            <td>3 hours</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>Accessibility & SEO</td>
+            <td>2 hours</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section: Media -->
+    <section aria-labelledby="media-heading">
+      <h2 id="media-heading">Media Integration</h2>
+      <figure>
+        <img src="https://via.placeholder.com/400x200" alt="Sample placeholder image of HTML5 demonstration">
+        <figcaption>A sample image included using the HTML5 `<img>` element.</figcaption>
+      </figure>
+
+      <figure>
+        <audio controls>
+          <source src="sample-audio.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>An example of embedded audio.</figcaption>
+      </figure>
+
+      <figure>
+        <video controls width="400">
+          <source src="sample-video.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+        <figcaption>A short demo video embedded using `<video>`.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Section: Form -->
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">User Registration Form</h2>
+      <form action="#" method="post" autocomplete="on">
+        
+        <!-- Personal Info -->
+        <fieldset>
+          <legend>Personal Information</legend>
+          
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="John Doe" required minlength="2">
+          <br><br>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required>
+          <br><br>
+
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+          <small>Format: 123-456-7890</small>
+          <br><br>
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+        </fieldset>
+        
+        <br>
+
+        <!-- Account Info -->
+        <fieldset>
+          <legend>Account Details</legend>
+          
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" required minlength="5" maxlength="15">
+          <br><br>
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required minlength="8" placeholder="At least 8 characters">
+          <br><br>
+
+          <label for="confirm-password">Confirm Password:</label>
+          <input type="password" id="confirm-password" name="confirm-password" required>
+        </fieldset>
+        
+        <br>
+
+        <!-- Preferences -->
+        <fieldset>
+          <legend>Preferences</legend>
+          
+          <p>Choose your interests:</p>
+          <label><input type="checkbox" name="interest" value="html"> HTML</label>
+          <label><input type="checkbox" name="interest" value="css"> CSS</label>
+          <label><input type="checkbox" name="interest" value="js"> JavaScript</label>
+          <br><br>
+
+          <p>Select your subscription plan:</p>
+          <label><input type="radio" name="plan" value="free" required> Free</label>
+          <label><input type="radio" name="plan" value="premium"> Premium</label>
+          <label><input type="radio" name="plan" value="enterprise"> Enterprise</label>
+        </fieldset>
+        
+        <br>
+
+        <!-- Submission -->
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Enhanced HTML5 Assignment. All rights reserved.</p>
+  </footer>
+</body>
+</html>
